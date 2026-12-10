@@ -1,9 +1,10 @@
 {
   "game": "Married to a Vampire Shrimp",
   "sourceRepository": "https://github.com/programDraconic/IGTTAWAGMTAVSBHVFDAOUM",
-  "sourceCommit": "250a8b027d45fdf4d147c75ca58a89c560d4ff64",
+  "sourceCommit": "8b90106f29e804fc244d459965ad927ea59c9afd",
   "unityVersion": "6000.5.10f1",
   "platform": "WebGL",
   "buildDate": "2026-12-09",
-  "phoneControls": "Jump only during RunGun; Android fullscreen and landscape on first tap"
+  "phoneControls": "Jump only during RunGun; Android fullscreen and landscape on first tap",
+  "gameUrl": "https://married-to-a-vampire-shrimp.toughlatch2.chatgpt.site/"
 }
