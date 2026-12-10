@@ -1,10 +1,10 @@
 {
   "game": "Married to a Vampire Shrimp",
   "sourceRepository": "https://github.com/programDraconic/IGTTAWAGMTAVSBHVFDAOUM",
-  "sourceCommit": "8b90106f29e804fc244d459965ad927ea59c9afd",
+  "sourceCommit": "ccaf72eeead16f875e29b7042af1aabad2855f78",
   "unityVersion": "6000.5.10f1",
   "platform": "WebGL",
-  "buildDate": "2026-12-09",
+  "buildDate": "2026-12-10",
   "phoneControls": "Jump only during RunGun; Android fullscreen and landscape on first tap",
   "gameUrl": "https://devnishantpatel.github.io/vampire-shrimp-play/"
 }
