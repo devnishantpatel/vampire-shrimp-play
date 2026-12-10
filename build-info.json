@@ -4,5 +4,6 @@
   "sourceCommit": "250a8b027d45fdf4d147c75ca58a89c560d4ff64",
   "unityVersion": "6000.5.10f1",
   "platform": "WebGL",
-  "buildDate": "2026-12-09"
+  "buildDate": "2026-12-09",
+  "phoneControls": "Jump only during RunGun; Android fullscreen and landscape on first tap"
 }
